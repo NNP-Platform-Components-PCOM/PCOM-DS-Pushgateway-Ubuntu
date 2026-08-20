@@ -1,0 +1,19 @@
+# syntax=docker/dockerfile:1.7
+#
+# PCOM-DS-Pushgateway-Ubuntu
+# Pinned upstream image (prom/pushgateway:v1.11.3) republished under the NNP Data Store namespace.
+
+FROM prom/pushgateway:v1.11.3
+
+ARG BUILD_DATE
+ARG VCS_REF
+ARG VERSION="v1.11.3-v1"
+
+LABEL org.opencontainers.image.title="pcom-ds-pushgateway-ubuntu" \
+      org.opencontainers.image.description="NNP Data Store component: pushgateway-ubuntu" \
+      org.opencontainers.image.vendor="Nubo Native Platform" \
+      org.opencontainers.image.source="https://github.com/NNP-Platform-Components-PCOM/PCOM-DS-Pushgateway-Ubuntu" \
+      org.opencontainers.image.url="https://github.com/NNP-Platform-Components-PCOM/PCOM-DS-Pushgateway-Ubuntu" \
+      org.opencontainers.image.version="${VERSION}" \
+      org.opencontainers.image.revision="${VCS_REF}" \
+      org.opencontainers.image.created="${BUILD_DATE}"
